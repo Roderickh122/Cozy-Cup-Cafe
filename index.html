@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cozy Cup Café</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Cozy Cup Café home">
+          <span class="brand-mark">C</span>
+          <span>Cozy Cup Café</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#menu">Menu</a>
+          <a class="nav-link" href="#specials">Specials</a>
+          <a class="nav-link" href="#visit">Visit Us</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Cozy Cup Café welcome">
+        <div class="hero-content">
+          <p class="eyebrow">Neighborhood coffee shop</p>
+          <h1>Cozy Cup Café</h1>
+          <p class="tagline">Coffee, comfort, and community.</p>
+          <p class="hero-copy">
+            Settle in with handcrafted drinks, simple fresh food, and a warm corner for studying,
+            working, or catching up with friends.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#menu">View Menu</a>
+            <a class="button secondary" href="#visit">Plan Your Visit</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="section-text">
+          <p class="eyebrow">About us</p>
+          <h2>Your local place to pause for a while.</h2>
+          <p>
+            Cozy Cup Café is a neighborhood coffee shop focused on good drinks, simple food,
+            and a comfortable place to spend time. Whether you are opening a laptop, meeting a
+            friend, or stopping in for your usual, we keep the table warm and the coffee fresh.
+          </p>
+          <p>
+            Students, remote workers, and neighborhood regulars all find a little room here:
+            steady Wi-Fi, friendly faces, soft seats, and a menu made for everyday comfort.
+          </p>
+        </div>
+        <div class="about-panel">
+          <img src="assets/cafe-table.png" alt="A cozy cafe table with coffee and pastries" />
+          <div class="hours-card">
+            <span>Open daily</span>
+            <strong>7:30 AM - 7:00 PM</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-section section" id="menu">
+        <div class="section-heading">
+          <p class="eyebrow">Featured menu</p>
+          <h2>Favorites from the counter.</h2>
+        </div>
+        <div class="menu-grid" aria-label="Featured menu items">
+          <article class="menu-card">
+            <span class="category">Seasonal Drink</span>
+            <h3>Maple Latte</h3>
+            <p>Espresso, steamed milk, and maple warmth finished with cinnamon.</p>
+            <strong>$5.25</strong>
+          </article>
+          <article class="menu-card">
+            <span class="category">Coffee</span>
+            <h3>Vanilla Cold Brew</h3>
+            <p>Slow-steeped cold brew with a smooth vanilla finish over ice.</p>
+            <strong>$4.75</strong>
+          </article>
+          <article class="menu-card">
+            <span class="category">Pastry</span>
+            <h3>Blueberry Scone</h3>
+            <p>Buttery, tender, and baked with bright blueberries each morning.</p>
+            <strong>$3.50</strong>
+          </article>
+          <article class="menu-card">
+            <span class="category">Lunch</span>
+            <h3>Turkey Pesto Sandwich</h3>
+            <p>Roasted turkey, basil pesto, provolone, greens, and toasted bread.</p>
+            <strong>$8.95</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="specials section" id="specials">
+        <div class="section-heading">
+          <p class="eyebrow">Daily Specials</p>
+          <h2>Little reasons to stop by today.</h2>
+        </div>
+        <div class="special-controls" aria-label="Specials filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="drink">Drink Specials</button>
+          <button class="filter-button" type="button" data-filter="food">Food Specials</button>
+        </div>
+        <div class="special-list">
+          <article class="special-item" data-type="drink">
+            <span>Monday</span>
+            <h3>Free Size Upgrade</h3>
+            <p>Order any hot coffee and enjoy a free size upgrade.</p>
+          </article>
+          <article class="special-item" data-type="food">
+            <span>Wednesday</span>
+            <h3>Pastry Pair Deal</h3>
+            <p>Buy one pastry and get a second pastry half off.</p>
+          </article>
+          <article class="special-item" data-type="drink">
+            <span>Friday</span>
+            <h3>Seasonal Sip Discount</h3>
+            <p>Save on the featured seasonal drink before the weekend begins.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="visit section" id="visit">
+        <div class="visit-info">
+          <p class="eyebrow">Visit us</p>
+          <h2>Come in, get comfortable.</h2>
+          <div class="visit-details">
+            <p><strong>Address</strong><br />42 Queen Street West, Toronto, ON</p>
+            <p><strong>Hours</strong><br />Monday-Friday: 7:30 AM - 7:00 PM<br />Saturday: 8:00 AM - 6:00 PM<br />Sunday: 8:00 AM - 4:00 PM</p>
+            <p><strong>Phone</strong><br />416-555-0147</p>
+            <p><strong>Email</strong><br /><a href="mailto:hello@cozycupcafe.ca">hello@cozycupcafe.ca</a></p>
+            <p><strong>Good for</strong><br />Coffee dates, quiet study blocks, remote work, and a quick lunch.</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h2>Send a message</h2>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="button primary" type="submit">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Cozy Cup Café &copy; 2026. Made for slow mornings and good company.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
